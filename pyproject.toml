@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aa7075-stress-relaxation-pinn"
+version = "1.0.0"
+description = "Physics-informed neural network and constitutive benchmark studio for AA7075 stress relaxation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "Kanchan Singh" },
+  { name = "Deepak Kumar" },
+  { name = "Kali Prasad" },
+  { name = "Mrityunjay Singh" },
+]
+maintainers = [
+  { name = "Kanchan Singh" },
+]
+keywords = [
+  "physics-informed-neural-networks",
+  "stress-relaxation",
+  "aa7075",
+  "constitutive-modeling",
+  "pytorch",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "numpy>=2.0.0",
+  "torch>=2.2.0",
+  "openpyxl>=3.1.0",
+]
+
+[project.optional-dependencies]
+gui = [
+  "PySide6>=6.6.0",
+  "matplotlib>=3.8.0",
+  "pillow>=10.0.0",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+pinn-studio = "journal_pinn_app:main"
+
+[tool.setuptools]
+py-modules = [
+  "journal_pinn_core",
+  "journal_pinn_app",
+  "relaxation_plugin",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
