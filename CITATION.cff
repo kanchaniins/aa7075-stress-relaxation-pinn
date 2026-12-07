@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Stress-Relaxation PINN Studio (AA7075)"
+message: "If you use this software in academic work, please cite it using this metadata."
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Kanchan"
+  - family-names: "Kumar"
+    given-names: "Deepak"
+    affiliation: "Department of Mechanical Engineering, Indian Institute of Technology (BHU) Varanasi, India"
+  - family-names: "Prasad"
+    given-names: "Kali"
+    affiliation: "Department of Mechanical Engineering, Indian Institute of Technology Palakkad, India"
+  - family-names: "Singh"
+    given-names: "Mrityunjay"
+    affiliation: "Technical University of Darmstadt & GFZ Helmholtz Centre for Geosciences, Potsdam, Germany"
+repository-code: "https://github.com/<your-github-username>/aa7075-stress-relaxation-pinn"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+keywords:
+  - physics-informed neural networks
+  - stress relaxation
+  - AA7075
+  - constitutive modeling
+  - pytorch
